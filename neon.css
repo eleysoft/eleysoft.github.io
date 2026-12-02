@@ -1,0 +1,47 @@
+/* i-cube neon page: same layout as style.css, neon palette taken from the game. */
+body.neon {
+  --bg: #07050d;
+  --bg-2: #0d0918;
+  --stone: #e9f8ff;
+  --stone-dim: #a9bfd0;
+  --stone-dark: #6f7f93;
+  --accent: #3cf0ff;
+  --accent-2: #ff50c8;
+  --line: rgba(60, 240, 255, 0.16);
+  --serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+body.neon a:hover { color: #9ff8ff; }
+body.neon .top { background: rgba(7, 5, 13, 0.86); }
+body.neon .brand span { letter-spacing: 0.12em; }
+body.neon .hero { background: #07050d; }
+body.neon .hero-art { aspect-ratio: 16 / 9; object-position: center; }
+body.neon .tagline { text-shadow: 0 0 18px rgba(255, 80, 200, 0.45); }
+body.neon .btn {
+  background: rgba(255, 80, 200, 0.14);
+  color: #ffd0f1;
+  border: 2px solid #ff50c8;
+  box-shadow: 0 0 18px rgba(255, 80, 200, 0.45), inset 0 0 12px rgba(255, 80, 200, 0.25);
+}
+body.neon .btn:hover { color: #fff; filter: brightness(1.12); }
+body.neon h2 { text-shadow: 0 0 14px rgba(60, 240, 255, 0.35); }
+body.neon .card {
+  border-color: rgba(60, 240, 255, 0.22);
+  background: rgba(60, 240, 255, 0.04);
+  box-shadow: inset 0 0 18px rgba(60, 240, 255, 0.05);
+}
+body.neon .card h3 { color: #ff7fd6; }
+body.neon .shots img { border-color: rgba(255, 80, 200, 0.35); }
+body.neon .steps li::before { background: #ff50c8; color: #1a0614; box-shadow: 0 0 12px rgba(255, 80, 200, 0.6); }
+body.neon .contact-box { background: rgba(60, 240, 255, 0.05); }
+
+/* "More games" cards (used on both pages) */
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.game {
+  display: flex; gap: 16px; align-items: center;
+  padding: 18px; border-radius: var(--radius); border: 1px solid var(--line);
+  color: var(--stone); text-decoration: none;
+}
+.game:hover { border-color: var(--accent); color: var(--stone); }
+.game img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+.game strong { display: block; font-size: 18px; margin-bottom: 2px; }
+.game span { color: var(--stone-dim); font-size: 15px; }
