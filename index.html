@@ -3,68 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore the rolling-cube puzzle games by Eleysoft: i-cube ultimate, i-cube gothic and i-cube neon.">
-  <meta name="theme-color" content="#f7f3ea">
-  <title>Eleysoft | Games</title>
+  <meta name="description" content="Explore i-cube ultimate and i-cube neon, two rolling-cube puzzle games from Eleysoft.">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta property="og:title" content="Eleysoft | i-cube games">
+  <meta property="og:image" content="https://eleysoft.github.io/img/ultimate-stone.webp">
+  <title>Eleysoft | i-cube games</title>
+  <link rel="icon" href="assets/eleysoft-icon.png">
   <link rel="stylesheet" href="eleysoft.css">
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead wrap">
     <a class="brand" href="./" aria-current="page">Eleysoft<span>.</span></a>
     <nav aria-label="Main navigation">
-      <a href="#games">Games</a>
+      <a href="ultimate.html">Ultimate</a>
+      <a href="neon.html">Neon</a>
       <a href="privacy.html">Privacy Policy</a>
     </nav>
   </header>
-
-  <main id="main" class="wrap">
-    <section class="feature" aria-labelledby="feature-title">
-      <div class="feature-copy">
-        <h1 id="feature-title">Games by<br>Eleysoft</h1>
-        <p>Explore the i-cube puzzle games. Plan your route, roll the cube and clear the board one tile at a time.</p>
-        <a class="button" href="ultimate.html">Explore i-cube ultimate <span aria-hidden="true">↗</span></a>
-      </div>
-      <img class="feature-shot" src="img/ultimate-stone.webp" width="1280" height="720" alt="An i-cube ultimate puzzle with an engraved limestone cube" fetchpriority="high">
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="intro-title">
+      <h1 id="intro-title">Roll the cube.<br><span>Clear the board.</span></h1>
+      <p>Every tile you leave disappears. Plan your route through two editions of Eleysoft’s rolling-cube puzzle for Android.</p>
     </section>
-
-    <section id="games" class="catalog" aria-labelledby="games-title">
-      <h2 id="games-title">Games</h2>
-      <div class="games">
-        <article class="game">
-          <a href="ultimate.html" class="game-link">
-            <img src="img/ultimate-stone.webp" alt="" loading="lazy">
-            <div class="game-copy">
-              <h3>i-cube ultimate <span aria-hidden="true">↗</span></h3>
-              <p>Clear 100 puzzles across six themes, from limestone to paper.</p>
+    <section class="editions" id="games" aria-label="i-cube games">
+      <article class="edition edition-ultimate">
+        <a class="edition-link" href="ultimate.html" aria-labelledby="ultimate-title">
+          <div class="edition-media"><img src="img/ultimate-stone.webp" width="1600" height="900" alt="A dark engraved cube on a sunlit limestone puzzle board" fetchpriority="high"></div>
+          <div class="edition-copy">
+            <img class="app-icon" src="assets/ultimate-icon.webp" width="72" height="72" alt="">
+            <div>
+              <h2 id="ultimate-title">i-cube ultimate</h2>
+              <p>Take on 100 puzzles across six themes, from engraved limestone to folded paper.</p>
             </div>
-          </a>
-        </article>
-        <article class="game">
-          <a href="gothic.html" class="game-link">
-            <img src="img/shot_level95.jpg" alt="" loading="lazy">
-            <div class="game-copy">
-              <h3>i-cube gothic <span aria-hidden="true">↗</span></h3>
-              <p>Find a path across crumbling tiles in a torchlit dungeon.</p>
+            <span class="edition-cta" aria-hidden="true">Explore Ultimate</span>
+          </div>
+        </a>
+      </article>
+      <article class="edition edition-neon">
+        <a class="edition-link" href="neon.html" aria-labelledby="neon-title">
+          <div class="edition-media"><img src="img/neon-extreme.webp" width="1600" height="900" alt="A luminous magenta cube surrounded by cyan and violet tiles"></div>
+          <div class="edition-copy">
+            <img class="app-icon" src="assets/neon-icon.webp" width="72" height="72" alt="">
+            <div>
+              <h2 id="neon-title">i-cube neon</h2>
+              <p>Trace a route across glowing cyan and violet tiles that burst into light behind you.</p>
             </div>
-          </a>
-        </article>
-        <article class="game">
-          <a href="neon.html" class="game-link">
-            <img src="img/neon_shot_level98.jpg" alt="" loading="lazy">
-            <div class="game-copy">
-              <h3>i-cube neon <span aria-hidden="true">↗</span></h3>
-              <p>Roll across a glowing grid in this retro-futuristic cube puzzle.</p>
-            </div>
-          </a>
-        </article>
-      </div>
+            <span class="edition-cta" aria-hidden="true">Explore Neon</span>
+          </div>
+        </a>
+      </article>
     </section>
   </main>
-
   <footer class="site-footer wrap">
+    <a class="brand" href="./">Eleysoft<span>.</span></a>
     <span>© 2026 Eleysoft</span>
-    <div><a href="privacy.html">Privacy Policy</a><a href="mailto:eleysoft@gmail.com">Contact</a></div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:eleysoft@gmail.com">Contact</a>
+    </div>
   </footer>
 </body>
 </html>
